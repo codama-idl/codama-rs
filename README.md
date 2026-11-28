@@ -3,7 +3,7 @@
 Codama for Rust describes your Solana programs with Rust attributes and generates a [Codama](https://github.com/codama-idl/codama) IDL from their source code. The IDL then renders clients, documentation and more through the Codama ecosystem.
 
 ```rust
-use codama::{codama, CodamaAccount, CodamaInstruction};
+use codama::{CodamaAccount, CodamaInstruction};
 
 #[derive(CodamaAccount)]
 #[codama(seed(type = string(utf8), value = "vault"))]
